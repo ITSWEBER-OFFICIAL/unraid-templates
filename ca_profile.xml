@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<CommunityApplications>
+  <Profile>Official Unraid templates by ITSWEBER, maintained by the upstream author of each app. ITSWEBER Play is a self-hosted video platform with a live theme editor, HLS streaming and yt-dlp import. ITSWEBER Mesh is a homelab dashboard for services, server stats, smart home and cameras. ITSWEBER Send is end-to-end encrypted file sharing in a single container. All apps are open source under AGPL-3.0 and ship as images on GitHub Container Registry. For help, open an issue in the GitHub repository of the app in question.</Profile>
+  <Icon>https://raw.githubusercontent.com/ITSWEBER-OFFICIAL/unraid-templates/main/icon.png</Icon>
+  <WebPage>https://github.com/ITSWEBER-OFFICIAL</WebPage>
+</CommunityApplications>
