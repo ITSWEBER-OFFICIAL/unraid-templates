@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Container version="2">
+  <Name>itsweber-tools</Name>
+  <Repository>ghcr.io/itsweber-official/itsweber-tools:latest</Repository>
+  <Registry>https://ghcr.io/itsweber-official/itsweber-tools</Registry>
+  <Network>bridge</Network>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/ITSWEBER-OFFICIAL/itsweber-tools/issues</Support>
+  <Project>https://github.com/ITSWEBER-OFFICIAL/itsweber-tools</Project>
+  <Overview>Local IT toolbox with 163 tools: Crypto, Converter, Network, Docker, Images, Text and more. Everything runs in the browser. No cloud, no login, no telemetry. All settings are stored in localStorage.</Overview>
+  <Category>Tools:Utilities Productivity:</Category>
+  <WebUI>http://[IP]:[PORT:8088]/</WebUI>
+  <TemplateURL>https://raw.githubusercontent.com/ITSWEBER-OFFICIAL/unraid-templates/main/templates/itsweber-tools.xml</TemplateURL>
+  <Icon>https://raw.githubusercontent.com/ITSWEBER-OFFICIAL/itsweber-tools/main/public/brand/itsweber-tools-mark.png</Icon>
+  <ExtraParams>--security-opt no-new-privileges:true</ExtraParams>
+  <Config Name="Web UI Port" Target="80" Default="8088" Mode="tcp" Description="Host port for the ItsWeber Tools web interface." Type="Port" Display="always" Required="true" Mask="false">8088</Config>
+</Container>
